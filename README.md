@@ -25,102 +25,214 @@ Execute the program using runserver command.
 # PROGRAM
 ```
 
-<html>
+
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Simple Calculator</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slot Time Table</title>
 
     <style>
         body {
-            background-color: gold;
+            font-family: "Times New Roman", serif;
+            margin: 10px;
+            background-color: white;
+        }
+
+        .college {
+            text-align: center;
+            color: #183c83;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .college span {
+            color: red;
+        }
+
+        h3 {
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 28px;
+        }
+
+        th, td {
+            border: 2px solid #999;
+            padding: 10px 5px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .timetable th,
+        .time {
+            background-color: yellow;
+            font-weight: bold;
+        }
+
+        .timetable td {
+            background-color: #00dddd;
+        }
+
+        .lunch {
+            letter-spacing: 5px;
+        }
+
+        .subjects th {
+            background-color: #f5f5f5;
+        }
+
+        .subjects td {
+            text-align: left;
+        }
+
+        .subjects td:first-child {
             text-align: center;
         }
 
-        h1 {
-            color: aqua;
-        }
+        @media (max-width: 600px) {
+            th, td {
+                font-size: 12px;
+                padding: 6px 2px;
+            }
 
-        .calc {
-            background-color: whitesmoke;
-             width: 360px;
-             margin: auto;
-             padding: 20px;
-             border: 3px solid black;
-        }
-
-        #cal {
-            width: 250px;
-            height: 30px;
-            margin-bottom: 10px;
-            font-size: 20px;
-            margin-top: 10px;
-            padding: 10px;
-            text-align: right;
-        }
-
-        .row {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        input[type="button"] {
-            width: 100%;
-            height: 55px;
-            font-size: 20px;
-            background-color: gray;
-            border: 1px solid black;
-            box-sizing: border-box;
-            margin: 0;
+            .college {
+                font-size: 18px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <h1>Calculator</h1>
-
-    <div class="calc">
-
-        <input type="text" id="cal">
-
-        <div class="row">
-            <input type="button" value="1" onclick="cal.value+='1'">
-            <input type="button" value="2" onclick="cal.value+='2'">
-            <input type="button" value="3" onclick="cal.value+='3'">
-            <input type="button" value="+" onclick="cal.value+='+'">
-        </div>
-
-        <div class="row">
-            <input type="button" value="4" onclick="cal.value+='4'">
-            <input type="button" value="5" onclick="cal.value+='5'">
-            <input type="button" value="6" onclick="cal.value+='6'">
-            <input type="button" value="-" onclick="cal.value+='-'">
-        </div>
-
-        <div class="row">
-            <input type="button" value="7" onclick="cal.value+='7'">
-            <input type="button" value="8" onclick="cal.value+='8'">
-            <input type="button" value="9" onclick="cal.value+='9'">
-            <input type="button" value="*" onclick="cal.value+='*'">
-        </div>
-
-        <div class="row">
-            <input type="button" value="0" onclick="cal.value+='0'">
-            <input type="button" value="=" onclick="cal.value=eval(cal.value)">
-            <input type="button" value="C" onclick="cal.value=''">
-            <input type="button" value="/" onclick="cal.value+='/ '">
-        </div>
-
+    <div class="college">
+        SAVEETHA <span>AUTONOMOUS</span><br>
+        ENGINEERING COLLEGE<br>
+        <small style="font-size:14px;">
+            Approved by AICTE | Affiliated to Anna University
+        </small>
     </div>
+
+    <h3>SLOT TIME TABLE </h3>
+
+    <table class="timetable">
+        <tr>
+            <th>Day/Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+        </tr>
+
+        <tr>
+            <td class="time">8-9.30</td>
+            <td colspan="1">web application</td>
+            <td>web application</td>
+            <td>calculats</td>
+            <td>software engennering</td>
+            <td>FREE SLOT</td>
+            <td>python</td>
+        </tr>
+
+        <tr>
+            <td class="time">9.45-11.15</td>
+            <td>python</td>
+            <td>FREE SLOT</td>
+            <td>FREE SLOT</td>
+            <td>FREE SLOT</td>
+            <td>PHY</td>
+            <td>BEEE</td>
+        </tr>
+
+        <tr>
+            <td class="time">12-1</td>
+            <td colspan="6" class="lunch">LUNCH</td>
+        </tr>
+
+        <tr>
+            <td class="time">1.15-2.45</td>
+            <td colspan="1">software engeenering</td>
+            <td>FREE SLOT</td>
+            <td>FREE SLOT</td>
+            <td>software engeenering</td>
+            <td>FREE SLOT</td>
+            <td>web application</td>
+        </tr>
+
+        <tr>
+            <td class="time">3-4.30</td>
+            <td colspan="2">FREE SLOT</td>
+            <td>EDM</td>
+            <td>FREE SLOT</td>
+            <td>FREE SLOT</td>
+            
+            <td>EDM</td>
+        </tr>
+    </table>
+
+    <table class="subjects">
+        <tr>
+            <th>S. No.</th>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+        </tr>
+
+        <tr>
+            <td>1.</td>
+            <td>19AI414</td>
+            <td>Fundamentals of Web Application Development (FWAD)</td>
+        </tr>
+
+        <tr>
+            <td>2.</td>
+            <td>19AI301</td>
+            <td>Python programming</td>
+        </tr>
+
+        <tr>
+            <td>3.</td>
+            <td>19CS408</td>
+            <td>Software engineering</td>
+        </tr>
+
+        <tr>
+            <td>4.</td>
+            <td>19EE305</td>
+            <td>BEEE</td>
+        </tr>
+
+        <tr>
+            <td>5.</td>
+            <td>19MA201</td>
+            <td>Calculus and Matrix Algebra (MAT)</td>
+        </tr>
+
+        <tr>
+            <td>6.</td>
+            <td>19AI302</td>
+            <td>EDM</td>
+        </tr>
+    </table>
 
 </body>
 </html>
 
+
 ```
 # OUTPUT
-<img width="700" height="500" alt="Screenshot 2026-12-06 225054" src="https://github.com/user-attachments/assets/446a512a-ec01-41d0-adde-e76a5f790011" />
-<img width="700" height="500" alt="Screenshot 2026-12-06 225107" src="https://github.com/user-attachments/assets/3f19b2a2-bff8-465c-a187-5e3c08f09fc8" />
+<img width="1917" height="817" alt="Screenshot 2026-12-11 102348" src="https://github.com/user-attachments/assets/19955c6c-8632-4877-a716-738e219dd46d" />
+
+<img width="1916" height="526" alt="image" src="https://github.com/user-attachments/assets/ec36db68-5c00-4f80-8873-c6ded4abdd0c" />
 
 
 
